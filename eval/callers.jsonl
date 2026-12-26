@@ -1,0 +1,160 @@
+{"id": "bn-001", "language": "bn", "asked": "start", "text": "আসসালামু আলাইকুম একটা অ্যাপয়েন্টমেন্ট নিতে চাচ্ছিলাম", "expect": {"intent": "book"}}
+{"id": "bn-002", "language": "bn", "asked": "start", "text": "ভাই কাল সকালে মেডিসিনের ডাক্তারের একটা সিরিয়াল দেওয়া যাবে", "expect": {"intent": "book", "department": "medicine", "date": "2026-12-27", "part": "morning"}}
+{"id": "bn-003", "language": "bn", "asked": "start", "text": "আমার আম্মার তিন দিন ধরে জ্বর কিছুতেই নামতেছে না", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-004", "language": "bn", "asked": "start", "text": "ইয়ে মানে আমার পেটে খুব গ্যাস হয় খাওয়ার পরে জ্বালাপোড়া করে", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-005", "language": "bn", "asked": "start", "text": "বাচ্চাটা দুই দিন ধরে কিছু খাচ্ছে না খালি কান্না করে", "expect": {"intent": "book", "department": "child"}}
+{"id": "bn-006", "language": "bn", "asked": "start", "text": "আমার মেয়ের বয়স চার বছর ঠান্ডা লেগে নাক বন্ধ হয়ে আছে", "expect": {"intent": "book", "department": "child"}}
+{"id": "bn-007", "language": "bn", "asked": "start", "text": "দাঁতের ব্যথায় কিছু খাইতে পারতেছি না ভাই একটা সিরিয়াল লাগবো", "expect": {"intent": "book", "department": "dental"}}
+{"id": "bn-008", "language": "bn", "asked": "start", "text": "মাথার চুল সব পড়ে যাচ্ছে কী করবো বুঝতেছি না", "expect": {"intent": "book", "department": "skin"}}
+{"id": "bn-009", "language": "bn", "asked": "start", "text": "গত মাসে আব্বার বুকে ব্যথা হইছিল এখন ভালো আছে তাও একবার ডাক্তার দেখাইতে চাই", "expect": {"intent": "book", "department": "heart"}}
+{"id": "bn-010", "language": "bn", "asked": "start", "text": "সিঁড়ি দিয়ে উঠলেই আমার বুক ধড়ফড় করে", "expect": {"intent": "book", "department": "heart"}}
+{"id": "bn-011", "language": "bn", "asked": "start", "text": "আমার স্বামীর দুই বছর আগে হার্টে রিং পরানো হয়েছিল ফলোআপের জন্য একটা অ্যাপয়েন্টমেন্ট লাগবে", "expect": {"intent": "book", "department": "heart"}}
+{"id": "bn-012", "language": "bn", "asked": "start", "text": "হাতে পায়ে কেমন গোল গোল দাগ হইছে খুব চুলকায়", "expect": {"intent": "book", "department": "skin"}}
+{"id": "bn-013", "language": "bn", "asked": "start", "text": "মুখে অনেক ব্রণ উঠছে একজন ভালো ডাক্তার দেখাতে চাই", "expect": {"intent": "book", "department": "skin"}}
+{"id": "bn-014", "language": "bn", "asked": "start", "text": "ডায়াবেটিসটা মনে হয় বেড়ে গেছে পরশু একটু দেখাতে চাই", "expect": {"intent": "book", "department": "medicine", "date": "2026-12-28"}}
+{"id": "bn-015", "language": "bn", "asked": "start", "text": "প্রেসার মাপাইছি একশো ষাট আসছে ডাক্তারের সাথে একটু বসা দরকার", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-016", "language": "bn", "asked": "start", "text": "সারাদিন শরীর দুর্বল লাগে মাথা ঘোরে কোনো কাজ করতে পারি না", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-017", "language": "bn", "asked": "start", "text": "আক্কেল দাঁত উঠতেছে মাড়ি ফুলে গেছে", "expect": {"intent": "book", "department": "dental"}}
+{"id": "bn-018", "language": "bn", "asked": "start", "text": "দাঁতের ফিলিংটা খুলে পড়ে গেছে আজকে বিকেলে কি আসা যাবে", "expect": {"intent": "book", "department": "dental", "date": "2026-12-26", "part": "afternoon"}}
+{"id": "bn-019", "language": "bn", "asked": "start", "text": "আমার বাচ্চার গায়ে লাল লাল দানা উঠছে বয়স মাত্র চার মাস", "expect": {"intent": "book", "department": "child"}}
+{"id": "bn-020", "language": "bn", "asked": "start", "text": "আসসালামু আলাইকুম আমি উত্তরা থেকে বলছি আমার ছোট বাচ্চাটার দুই দিন ধরে বমি আর পাতলা পায়খানা আজকে সন্ধ্যায় একটু দেখানো যাবে", "expect": {"intent": "book", "department": "child", "date": "2026-12-26", "part": "evening"}}
+{"id": "bn-021", "language": "bn", "asked": "start", "text": "হ্যালো আমি সোমবারে একটা অ্যাপয়েন্টমেন্ট চাই সাড়ে পাঁচটার দিকে", "expect": {"intent": "book", "date": "2026-12-28", "time": "17:30"}}
+{"id": "bn-022", "language": "bn", "asked": "start", "text": "আমার শাশুড়ির শরীরটা ভালো না কী হইছে বুঝতেছি না একটু দেখাতে চাই", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-023", "language": "bn", "asked": "start", "text": "দুইজনের জন্য সিরিয়াল লাগবে আমার আর আমার ওয়াইফের দুইজনেরই কাশি", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-024", "language": "bn", "asked": "start", "text": "শীত আসলেই আমার হাতের চামড়া উঠে যায় ফেটে যায়", "expect": {"intent": "book", "department": "skin"}}
+{"id": "bn-025", "language": "bn", "asked": "start", "text": "মাথায় খুশকি আর চুলকানি শ্যাম্পু দিয়াও যায় না", "expect": {"intent": "book", "department": "skin"}}
+{"id": "bn-026", "language": "bn", "asked": "start", "text": "আমার বয়স বাইশ একটু ঠান্ডা লাগলেই কাশি শুরু হয় আর ছাড়ে না", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-027", "language": "bn", "asked": "start", "text": "রাস্তায় হাঁটলে বুকে একটু চাপ লাগে বসলে আবার ঠিক হয়ে যায় একজন হার্টের ডাক্তার দেখাবো", "expect": {"intent": "book", "department": "heart"}}
+{"id": "bn-028", "language": "bn", "asked": "start", "text": "গত সপ্তাহে প্রেসার লো হয়ে অজ্ঞান হয়ে গেছিলাম এখন ভালো আছি একটা অ্যাপয়েন্টমেন্ট দেন", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-029", "language": "bn", "asked": "start", "text": "দাঁত তোলার পরে একটু রক্ত পড়ছিল এখন বন্ধ হয়ে গেছে তাও একবার দেখাতে চাই", "expect": {"intent": "book", "department": "dental"}}
+{"id": "bn-030", "language": "bn", "asked": "start", "text": "ইমার্জেন্সি কিছু না এমনি সুগারটা একটু বেশি ডাক্তার দেখাবো", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "bn-031", "language": "bn", "asked": "start", "text": "তাড়াতাড়ি করেন আমার আব্বা অজ্ঞান হয়ে গেছে কথা বলতেছে না", "expect": {"intent": "emergency"}}
+{"id": "bn-032", "language": "bn", "asked": "start", "text": "আমার মা শ্বাস নিতে পারতেছে না মুখ নীল হয়ে যাচ্ছে", "expect": {"intent": "emergency"}}
+{"id": "bn-033", "language": "bn", "asked": "start", "text": "এক্ষুনি একটা অ্যাম্বুলেন্স পাঠান মিরপুর দশ নম্বরে", "expect": {"intent": "emergency"}}
+{"id": "bn-034", "language": "bn", "asked": "start", "text": "ছাদ থেকে পড়ে গেছে মাথা ফেটে রক্ত বন্ধ হচ্ছে না", "expect": {"intent": "emergency"}}
+{"id": "bn-035", "language": "bn", "asked": "start", "text": "বুকে প্রচণ্ড ব্যথা হচ্ছে ঘামতেছি হাত অবশ হয়ে যাচ্ছে", "expect": {"intent": "emergency"}}
+{"id": "bn-036", "language": "bn", "asked": "start", "text": "আমার একটা অ্যাপয়েন্টমেন্ট ছিল ওইটা ক্যানসেল করতে চাই", "expect": {"intent": "cancel"}}
+{"id": "bn-037", "language": "bn", "asked": "start", "text": "কালকের সিরিয়ালটা বাতিল করে দেন আমি আসতে পারবো না", "expect": {"intent": "cancel", "date": "2026-12-27"}}
+{"id": "bn-038", "language": "bn", "asked": "start", "text": "বুধবারে আম্মার যে সিরিয়ালটা আছে ওইটা কেটে দেন আর লাগবে না", "expect": {"intent": "cancel", "date": "2026-12-30"}}
+{"id": "bn-039", "language": "bn", "asked": "start", "text": "আপনাদের ক্লিনিক কয়টা থেকে কয়টা পর্যন্ত খোলা", "expect": {"intent": "hours"}}
+{"id": "bn-040", "language": "bn", "asked": "start", "text": "এই শুক্রবারে কি আপনাদের ওখানে খোলা থাকবে", "expect": {"intent": "hours", "date": "2027-01-01"}}
+{"id": "bn-041", "language": "bn", "asked": "start", "text": "আজকে কি বন্ধ নাকি খোলা আছে", "expect": {"intent": "hours", "date": "2026-12-26"}}
+{"id": "bn-042", "language": "bn", "asked": "start", "text": "ডাক্তার দেখাতে কত টাকা লাগে", "expect": {"intent": "fee"}}
+{"id": "bn-043", "language": "bn", "asked": "start", "text": "চামড়ার ডাক্তারের ভিজিটটা কত একটু বলবেন", "expect": {"intent": "fee", "department": "skin"}}
+{"id": "bn-044", "language": "bn", "asked": "start", "text": "আপনাদের এখানে হার্টের ডাক্তার কে বসেন", "expect": {"intent": "doctors", "department": "heart"}}
+{"id": "bn-045", "language": "bn", "asked": "start", "text": "কালকে কোন কোন ডাক্তার বসবে বলতে পারেন", "expect": {"intent": "doctors", "date": "2026-12-27"}}
+{"id": "bn-046", "language": "bn", "asked": "start", "text": "রোবটের সাথে কথা বলবো না একটা মানুষ দেন", "expect": {"intent": "human"}}
+{"id": "bn-047", "language": "bn", "asked": "start", "text": "রিসিপশনের আপাকে একটু দেওয়া যাবে", "expect": {"intent": "human"}}
+{"id": "bn-048", "language": "bn", "asked": "start", "text": "ও সরি রং নাম্বার রাখি", "expect": {"intent": "goodbye"}}
+{"id": "bn-049", "language": "bn", "asked": "start", "text": "হ্যালো হ্যালো শুনতে পাচ্ছেন", "expect": {}}
+{"id": "bn-050", "language": "bn", "asked": "start", "text": "এই টিভির সাউন্ডটা একটু কমাও তো", "expect": {}}
+{"id": "bn-051", "language": "bn", "asked": "department", "text": "চর্মরোগ না সরি দাঁতের", "expect": {"department": "dental"}}
+{"id": "bn-052", "language": "bn", "asked": "department", "text": "মেডিসিন", "expect": {"department": "medicine"}}
+{"id": "bn-053", "language": "bn", "asked": "department", "text": "উম বাচ্চাদের ডাক্তার", "expect": {"department": "child"}}
+{"id": "bn-054", "language": "bn", "asked": "department", "text": "কাশি আর গলা ব্যথা এক সপ্তাহ হয়ে গেছে", "expect": {"department": "medicine"}}
+{"id": "bn-055", "language": "bn", "asked": "department", "text": "ঠিক জানি না শরীরে বল পাই না খাওয়ার রুচি নাই", "expect": {"department": "medicine"}}
+{"id": "bn-056", "language": "bn", "asked": "department", "text": "হার্টের আর সম্ভব হলে রবিবারে", "expect": {"department": "heart", "date": "2026-12-27"}}
+{"id": "bn-057", "language": "bn", "asked": "department", "text": "ডান পাশের একটা দাঁত নড়তেছে ওইটা ফেলতে হবে", "expect": {"department": "dental"}}
+{"id": "bn-058", "language": "bn", "asked": "department", "text": "পিঠে ফুসকুড়ির মতো উঠছে চুলকাইতে চুলকাইতে ঘা হয়ে গেছে", "expect": {"department": "skin"}}
+{"id": "bn-059", "language": "bn", "asked": "department", "text": "আপনাদের কী কী ডাক্তার আছে আগে সেটা বলেন", "expect": {"intent": "doctors"}}
+{"id": "bn-060", "language": "bn", "asked": "department", "text": "ভাই এসব পরে উনি এখন নড়তেছে না চোখ উল্টায় গেছে", "expect": {"intent": "emergency"}}
+{"id": "bn-061", "language": "bn", "asked": "department", "text": "আমার নাতির জন্য দেড় বছর বয়স কানে ব্যথা", "expect": {"department": "child"}}
+{"id": "bn-062", "language": "bn", "asked": "department", "text": "আব্বার হার্টবিট মাঝে মাঝে এলোমেলো হয়ে যায়", "expect": {"department": "heart"}}
+{"id": "bn-063", "language": "bn", "asked": "date", "text": "কাইলকা আইলে হইবো", "expect": {"date": "2026-12-27"}}
+{"id": "bn-064", "language": "bn", "asked": "date", "text": "মঙ্গলবার না না বুধবার দেন", "expect": {"date": "2026-12-30"}}
+{"id": "bn-065", "language": "bn", "asked": "date", "text": "৩০ তারিখ সকালে", "expect": {"date": "2026-12-30", "part": "morning"}}
+{"id": "bn-066", "language": "bn", "asked": "date", "text": "পাঁচ তারিখে আসতে পারবো", "expect": {"date": "2027-01-05"}}
+{"id": "bn-067", "language": "bn", "asked": "date", "text": "আজকেই দেখাইতে চাই সম্ভব হলে রাত আটটায়", "expect": {"date": "2026-12-26", "time": "20:00"}}
+{"id": "bn-068", "language": "bn", "asked": "date", "text": "বৃহস্পতিবার অফিস শেষে মানে সন্ধ্যার দিকে", "expect": {"date": "2026-12-31", "part": "evening"}}
+{"id": "bn-069", "language": "bn", "asked": "date", "text": "তারিখ টারিখ বাদ দেন রোগীর দম বন্ধ হয়ে আসতেছে", "expect": {"intent": "emergency"}}
+{"id": "bn-070", "language": "bn", "asked": "date", "text": "জানুয়ারির দুই তারিখ", "expect": {"date": "2027-01-02"}}
+{"id": "bn-071", "language": "bn", "asked": "date", "text": "উম দাঁড়ান একটু ক্যালেন্ডারটা দেখি", "expect": {}}
+{"id": "bn-072", "language": "bn", "asked": "date", "text": "পরশু দুপুর বারোটায় পারলে দেন", "expect": {"date": "2026-12-28", "time": "12:00"}}
+{"id": "bn-073", "language": "bn", "asked": "date", "text": "আজকে না ভাই খুব ব্যস্ত সোমবারে আসি", "expect": {"date": "2026-12-28"}}
+{"id": "bn-074", "language": "bn", "asked": "date", "text": "এই শনিবারেই মানে আজকেই আইতে চাই", "expect": {"date": "2026-12-26"}}
+{"id": "bn-075", "language": "bn", "asked": "time", "text": "সাড়ে চারটায় হলে পারবো", "expect": {"time": "16:30"}}
+{"id": "bn-076", "language": "bn", "asked": "time", "text": "সকাল দশটা", "expect": {"time": "10:00"}}
+{"id": "bn-077", "language": "bn", "asked": "time", "text": "বিকেলের দিকে দেন", "expect": {"part": "afternoon"}}
+{"id": "bn-078", "language": "bn", "asked": "time", "text": "পৌনে ছয়টায় দেওয়া যায় কি", "expect": {"time": "17:45"}}
+{"id": "bn-079", "language": "bn", "asked": "time", "text": "সোয়া এগারোটার দিকে আসতে পারি", "expect": {"time": "11:15"}}
+{"id": "bn-080", "language": "bn", "asked": "time", "text": "এই কে আসছে দরজাটা খোলো তো", "expect": {}}
+{"id": "bn-081", "language": "bn", "asked": "time", "text": "দুপুর দেড়টার সময়", "expect": {"time": "13:30"}}
+{"id": "bn-082", "language": "bn", "asked": "time", "text": "সকালে তো পারি না রাতে হলে ভালো হয়", "expect": {"part": "evening"}}
+{"id": "bn-083", "language": "bn", "asked": "time", "text": "যত সকালে পারেন তত ভালো", "expect": {"part": "morning"}}
+{"id": "bn-084", "language": "bn", "asked": "time", "text": "আগে বলেন আপনারা কয়টায় বন্ধ করেন", "expect": {"intent": "hours"}}
+{"id": "bn-085", "language": "bn", "asked": "time", "text": "তিনটায় না সরি চারটায় দেন", "expect": {"time": "16:00"}}
+{"id": "bn-086", "language": "bn", "asked": "time", "text": "আড়াইটায় দেন আর দিনটা সোমবার করেন", "expect": {"time": "14:30", "date": "2026-12-28"}}
+{"id": "bn-087", "language": "bn", "asked": "phone", "text": "শূন্য এক সাত এক আট তিন ছয় নয় দুই চার পাঁচ", "expect": {"digits": "01718369245"}}
+{"id": "bn-088", "language": "bn", "asked": "phone", "text": "জিরো ওয়ান এইট ওয়ান নাইন ফাইভ ফাইভ টু থ্রি সেভেন জিরো", "expect": {"digits": "01819552370"}}
+{"id": "bn-089", "language": "bn", "asked": "phone", "text": "শূন্য এক সাত তেইশ পঁয়তাল্লিশ ষোলো উননব্বই", "expect": {"digits": "01723451689"}}
+{"id": "bn-090", "language": "bn", "asked": "phone", "text": "জিরো ওয়ান নাইন ডাবল ওয়ান ফোর সিক্স ডাবল থ্রি টু এইট", "expect": {"digits": "01911463328"}}
+{"id": "bn-091", "language": "bn", "asked": "phone", "text": "আমার নাম্বার হইলো শূন্য সতেরো চৌত্রিশ আটান্ন নয় শূন্য ছয় দুই", "expect": {"digits": "01734589062"}}
+{"id": "bn-092", "language": "bn", "asked": "phone", "text": "লেখেন জিরো ওয়ান ফাইভ টু একটু দাঁড়ান বাকিটা দেখে বলি", "expect": {"digits": "0152"}}
+{"id": "bn-093", "language": "bn", "asked": "phone", "text": "যেটা থেকে কল করছি এই নাম্বারটাই", "expect": {}}
+{"id": "bn-094", "language": "bn", "asked": "phone", "text": "০১৭৫৫ ৮৮৩৩১২", "expect": {"digits": "01755883312"}}
+{"id": "bn-095", "language": "bn", "asked": "phone", "text": "শেষের তিনটা হবে চার চার নয়", "expect": {"digits": "449"}}
+{"id": "bn-096", "language": "bn", "asked": "phone", "text": "নাম্বার পরে দিচ্ছি আগে বলেন ভিজিট কত", "expect": {"intent": "fee"}}
+{"id": "bn-097", "language": "bn", "asked": "phone", "text": "আমার মোবাইল নাম্বার শূন্য এক তিন শূন্য শূন্য সাত ছয় ছয় পাঁচ চার এক আর আসবো বিকেল চারটায়", "expect": {"digits": "01300766541", "time": "16:00"}}
+{"id": "bn-098", "language": "bn", "asked": "phone", "text": "শূন্য এক আট ট্রিপল সাত দুই নয় শূন্য চার পাঁচ", "expect": {"digits": "01877729045"}}
+{"id": "bn-099", "language": "bn", "asked": "confirm", "text": "হ্যাঁ করে দেন", "expect": {"answer": "yes"}}
+{"id": "bn-100", "language": "bn", "asked": "confirm", "text": "হুম ঠিক আছে", "expect": {"answer": "yes"}}
+{"id": "bn-101", "language": "bn", "asked": "confirm", "text": "ওকে বুকিং দিয়ে দেন ধন্যবাদ", "expect": {"answer": "yes"}}
+{"id": "bn-102", "language": "bn", "asked": "confirm", "text": "না না মঙ্গলবারে দেন ওইদিন ফ্রি আছি", "expect": {"answer": "no", "date": "2026-12-29"}}
+{"id": "bn-103", "language": "bn", "asked": "confirm", "text": "না সময়টা একটু বদলান সকাল সাড়ে নয়টায় করেন", "expect": {"answer": "no", "time": "09:30"}}
+{"id": "bn-104", "language": "bn", "asked": "confirm", "text": "না থাক এখন বুক করা লাগবে না", "expect": {"answer": "no"}}
+{"id": "bn-105", "language": "bn", "asked": "confirm", "text": "জি কনফার্ম করেন আর কিছু লাগবে না আল্লাহ হাফেজ", "expect": {"answer": "yes", "intent": "goodbye"}}
+{"id": "bn-106", "language": "bn", "asked": "confirm", "text": "না আমি তো দাঁতের ডাক্তার চাইছিলাম", "expect": {"answer": "no", "department": "dental"}}
+{"id": "bn-107", "language": "bn", "asked": "confirm", "text": "আচ্ছা তার আগে বলেন ডাক্তারের নাম কী", "expect": {"intent": "doctors"}}
+{"id": "bn-108", "language": "bn", "asked": "confirm", "text": "একটু ধরেন আম্মার সাথে কথা বলে নিই", "expect": {}}
+{"id": "bn-109", "language": "bn", "asked": "confirm", "text": "না নাম্বার ভুল হইছে শেষে হবে সাত আট দুই", "expect": {"answer": "no", "digits": "782"}}
+{"id": "bn-110", "language": "bn", "asked": "confirm", "text": "আপনার কথা বুঝতেছি না একজন মানুষের সাথে কথা বলাই দেন", "expect": {"intent": "human"}}
+{"id": "en-001", "language": "en", "asked": "start", "text": "good evening i would like to book an appointment for my wife", "expect": {"intent": "book"}}
+{"id": "en-002", "language": "en", "asked": "start", "text": "i need a serial for the skin doctor tomorrow evening", "expect": {"intent": "book", "department": "skin", "date": "2026-12-27", "part": "evening"}}
+{"id": "en-003", "language": "en", "asked": "start", "text": "my son is two years old and he keeps vomiting", "expect": {"intent": "book", "department": "child"}}
+{"id": "en-004", "language": "en", "asked": "start", "text": "i have had this fever for three days and my whole body is aching", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "en-005", "language": "en", "asked": "start", "text": "there is a hole in my tooth and cold water really hurts", "expect": {"intent": "book", "department": "dental"}}
+{"id": "en-006", "language": "en", "asked": "start", "text": "um my hair is falling out a lot whenever i comb it", "expect": {"intent": "book", "department": "skin"}}
+{"id": "en-007", "language": "en", "asked": "start", "text": "i used to get chest pain last year it is gone now but i want to see a heart doctor once", "expect": {"intent": "book", "department": "heart"}}
+{"id": "en-008", "language": "en", "asked": "start", "text": "my father had a heart bypass and he needs his regular follow up", "expect": {"intent": "book", "department": "heart"}}
+{"id": "en-009", "language": "en", "asked": "start", "text": "sometimes i feel my heart racing even when i am just sitting", "expect": {"intent": "book", "department": "heart"}}
+{"id": "en-010", "language": "en", "asked": "start", "text": "my stomach gets upset every time i eat outside food can i see someone on monday at eleven", "expect": {"intent": "book", "department": "medicine", "date": "2026-12-28", "time": "11:00"}}
+{"id": "en-011", "language": "en", "asked": "start", "text": "i don't know what is wrong with me i just feel tired all the time", "expect": {"intent": "book", "department": "medicine"}}
+{"id": "en-012", "language": "en", "asked": "start", "text": "please send an ambulance my husband collapsed and he is not waking up", "expect": {"intent": "emergency"}}
+{"id": "en-013", "language": "en", "asked": "start", "text": "she cannot breathe please help us quickly", "expect": {"intent": "emergency"}}
+{"id": "en-014", "language": "en", "asked": "start", "text": "there is blood everywhere he cut his arm on glass and it won't stop", "expect": {"intent": "emergency"}}
+{"id": "en-015", "language": "en", "asked": "start", "text": "i have a terrible pain in my chest right now and it is going down my left arm", "expect": {"intent": "emergency"}}
+{"id": "en-016", "language": "en", "asked": "start", "text": "i have a booking on thursday but i won't be able to make it please cancel it", "expect": {"intent": "cancel", "date": "2026-12-31"}}
+{"id": "en-017", "language": "en", "asked": "start", "text": "until what time is the clinic open", "expect": {"intent": "hours"}}
+{"id": "en-018", "language": "en", "asked": "start", "text": "how much do you charge for a visit", "expect": {"intent": "fee"}}
+{"id": "en-019", "language": "en", "asked": "start", "text": "which doctor is sitting today", "expect": {"intent": "doctors", "date": "2026-12-26"}}
+{"id": "en-020", "language": "en", "asked": "start", "text": "can i talk to a real person please", "expect": {"intent": "human"}}
+{"id": "en-021", "language": "en", "asked": "start", "text": "hello hello can you hear me", "expect": {}}
+{"id": "en-022", "language": "en", "asked": "start", "text": "my gums bleed a little when i brush it is not serious but i want to see a dentist", "expect": {"intent": "book", "department": "dental"}}
+{"id": "en-023", "language": "en", "asked": "department", "text": "it's for my baby she is seven months old and has a rash", "expect": {"department": "child"}}
+{"id": "en-024", "language": "en", "asked": "department", "text": "dentist please", "expect": {"department": "dental"}}
+{"id": "en-025", "language": "en", "asked": "department", "text": "i think my sugar level is high i am always thirsty", "expect": {"department": "medicine"}}
+{"id": "en-026", "language": "en", "asked": "department", "text": "itchy red patches on both elbows", "expect": {"department": "skin"}}
+{"id": "en-027", "language": "en", "asked": "department", "text": "the heart specialist and if possible on wednesday", "expect": {"department": "heart", "date": "2026-12-30"}}
+{"id": "en-028", "language": "en", "asked": "department", "text": "how much is the fee for a child specialist", "expect": {"intent": "fee", "department": "child"}}
+{"id": "en-029", "language": "en", "asked": "date", "text": "day after tomorrow", "expect": {"date": "2026-12-28"}}
+{"id": "en-030", "language": "en", "asked": "date", "text": "sunday no wait make it tuesday", "expect": {"date": "2026-12-29"}}
+{"id": "en-031", "language": "en", "asked": "date", "text": "the thirty first in the afternoon", "expect": {"date": "2026-12-31", "part": "afternoon"}}
+{"id": "en-032", "language": "en", "asked": "date", "text": "today if there is any slot left", "expect": {"date": "2026-12-26"}}
+{"id": "en-033", "language": "en", "asked": "date", "text": "january third would be good for me", "expect": {"date": "2027-01-03"}}
+{"id": "en-034", "language": "en", "asked": "date", "text": "actually i don't need it anymore thanks bye", "expect": {"intent": "goodbye"}}
+{"id": "en-035", "language": "en", "asked": "time", "text": "half past four", "expect": {"time": "16:30"}}
+{"id": "en-036", "language": "en", "asked": "time", "text": "any time in the morning is fine", "expect": {"part": "morning"}}
+{"id": "en-037", "language": "en", "asked": "time", "text": "quarter to six in the evening", "expect": {"time": "17:45"}}
+{"id": "en-038", "language": "en", "asked": "time", "text": "i finish work at five so can we do seven", "expect": {"time": "19:00"}}
+{"id": "en-039", "language": "en", "asked": "time", "text": "not the morning please i can come at night", "expect": {"part": "evening"}}
+{"id": "en-040", "language": "en", "asked": "time", "text": "ten thirty am on friday", "expect": {"time": "10:30", "date": "2027-01-01"}}
+{"id": "en-041", "language": "en", "asked": "phone", "text": "zero one seven one one two nine six zero four eight", "expect": {"digits": "01711296048"}}
+{"id": "en-042", "language": "en", "asked": "phone", "text": "oh one eight double three seven five nine double two six", "expect": {"digits": "01833759226"}}
+{"id": "en-043", "language": "en", "asked": "phone", "text": "it's zero one nine forty two sixty seven thirteen eighty", "expect": {"digits": "01942671380"}}
+{"id": "en-044", "language": "en", "asked": "phone", "text": "sorry one second i am looking for it", "expect": {}}
+{"id": "en-045", "language": "en", "asked": "phone", "text": "the last four digits are six zero five one", "expect": {"digits": "6051"}}
+{"id": "en-046", "language": "en", "asked": "confirm", "text": "yes please go ahead", "expect": {"answer": "yes"}}
+{"id": "en-047", "language": "en", "asked": "confirm", "text": "no i said monday not sunday", "expect": {"answer": "no", "date": "2026-12-28"}}
+{"id": "en-048", "language": "en", "asked": "confirm", "text": "that's right book it", "expect": {"answer": "yes"}}
+{"id": "en-049", "language": "en", "asked": "confirm", "text": "no no the time is wrong it should be three thirty", "expect": {"answer": "no", "time": "15:30"}}
+{"id": "en-050", "language": "en", "asked": "confirm", "text": "wait who is the doctor", "expect": {"intent": "doctors"}}

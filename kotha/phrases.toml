@@ -1,0 +1,114 @@
+# What callers say, as beginnings of words: "বুক ব্যথা" also finds "বুকে খুব ব্যথা".
+# Up to three other words may stand between two of them, and "=" asks for the whole word.
+# When a sentence fits several, the first group in the file wins.
+
+[intents]
+emergency = """
+=বিষ, নড়ে না, নড়াচড়া কর না, কারেন্ট শক, শক খা, আগুন লা, পানিতে ডু, ডুবে গে, মুখ বেঁকে, মুখ বাঁকা, শ্বাস পা না, বাতাস পা না
+electric shock, electrocuted, drown, on fire, won t answer, can t speak, face drooping
+এক্সিডেন্ট, অ্যাক্সিডেন্ট, দুর্ঘটনা, রক্ত পড়ছে, রক্ত পড়তেছে, নড়ছে না, নড়তেছে না, সাড়া দি, কথা বলছে না, গলা আটকে, শ্বাসকষ্ট হচ্ছে এখন, মরে যা, সাপে কাট, পুড়ে গে
+accident, not responding, doesn t respond, not moving, collapsed, choking, can t wake, snake bite, dying, overdose
+অজ্ঞান, জ্ঞান নাই, জ্ঞান নেই, জ্ঞান হারা, জ্ঞান ফির, হুঁশ নাই, হুঁশ নেই, বেহুঁশ, অ্যাম্বুলেন্স, এম্বুলেন্স, ইমার্জেন্সি
+শ্বাস নিতে পার, শ্বাস বন্ধ, দম বন্ধ, নিঃশ্বাস নিতে পার, নিশ্বাস নিতে পার, রক্ত থাম, রক্ত বন্ধ হচ্ছে না, অনেক রক্ত, প্রচুর রক্ত
+বুক প্রচণ্ড ব্যথা, প্রচণ্ড বুক ব্যথা, বুক খুব ব্যথা হচ্ছে, বুক তীব্র ব্যথা, হার্ট অ্যাটাক, স্ট্রোক, খিঁচুনি, বিষ খে
+unconscious, not breathing, cannot breathe, can t breathe, passed out, fainted, not waking, ambulance, emergency
+heart attack, stroke, bleeding heav, bleeding a lot, heavy bleeding, blood won t stop, severe chest pain, terrible chest pain, terrible pain chest, severe pain chest, chest right now, crushing
+seizure, poison
+"""
+cancel = """
+যাচ্ছি না, আসছি না, আর আসব না, আর যাব না, বাদ দেন, বাদ দিয়ে, কেটে দেন, আসা সম্ভব না, যাওয়া সম্ভব না
+not coming, remove my, drop my, no longer need
+ক্যানসেল, ক্যান্সেল, বাতিল, আসতে পারব না, আসতে পারবো না, যেতে পারব না, আসা হবে না, অ্যাপয়েন্টমেন্ট বাদ, সিরিয়াল বাদ
+cancel, can t make it, cannot come, can t come, won t be able, call off
+"""
+human = """
+মানুষ দেন, কাউকে দেন, কাউকে দিন, লোকের সাথে, কথা বলা যাবে কারো, আপনি কি মানুষ, রোবট, মেশিনের সাথে, আসল মানুষ
+somebody, a human, staff, receptionist, operator, robot, connect me, transfer me
+মানুষের সাথে, মানুষের সঙ্গে, কারো সাথে কথা, কারও সাথে কথা, কারো সঙ্গে কথা, রিসেপশন, ম্যানেজার, অপারেটর, স্টাফের
+real person, a person, human, someone, reception, manager, operator, front desk, representative, agent
+"""
+fee = """
+ভিজিটের টাকা, ভিজিট ফি, দাম কত, টাকা কত, চার্জ, কত দিতে, কত করে
+consultation fee, pay, expensive
+ভিজিট কত, ফি কত, ফিস কত, কত টাকা, কত লাগ, কত খরচ, খরচ কত, খরচ কেমন, টাকা লাগ, ভিজিট কেমন, ফি কেমন, কত নেন, কত নেয়
+how much, =fee, =fees, cost, price, charge
+"""
+hours = """
+কখন আস, কয়টায় আস, কয়টায় শুরু, শুক্রবার খোলা, খোলা না বন্ধ, কতক্ষণ আছেন
+what time do you, how late, until what time, working hours, =shut
+কখন খোল, কয়টায় খোল, কয়টা পর্যন্ত, কতক্ষণ খোলা, খোলা থাক, খোলা আছে, বন্ধ থাক, বন্ধ কবে, কখন বন্ধ, কয়টায় বন্ধ, কয়টা থেকে, খোলা নাকি, খোলা কি
+=open, opening, opens, close, closes, closed, hours, working time
+"""
+doctors = """
+কোন ডাক্তার, কী কী ডাক্তার, কে বসেন, কে বসে, ডাক্তার কে, কোন কোন ডাক্তার, কে দেখেন, ডাক্তারের নাম, ডাক্তার নাম, কে আছেন, কোন দিন বসে, কবে বসে, কবে বসেন, কি বার বসে
+which doctor, who is the doctor, who sits, what doctor, name of the doctor, doctor s name, doctors do you, who is available, who s the doctor
+"""
+book = """
+দেখাব, দেখাইতে, দেখাতে হবে, দেখান লাগ, নাম লেখা, নাম লিখ, টাইম দেন, সময় দেন, বুকিং দি, স্লট
+come in, slot, visit the doctor, need a doctor, want a doctor, consult
+অ্যাপয়েন্টমেন্ট, এপয়েন্টমেন্ট, অ্যাপয়েনমেন্ট, সিরিয়াল, বুকিং, বুক কর, বুক দে, ডাক্তার দেখা, ডাক্তারকে দেখা, ডাক্তার লাগ, দেখাতে চা, দেখাতাম, দেখানো
+appointment, book, see a doctor, see the doctor, see someone, doctor visit, checkup, check up, schedule
+"""
+goodbye = """
+ঠিক আছে রাখ, পরে ফোন, পরে জানা, পরে কল, ভালো থাকবেন, থাক লাগ
+call later, call back later, call you back, never mind, i m done, have a nice day, have a good day
+আল্লাহ হাফেজ, খোদা হাফেজ, আর কিছু না, আর কিছু লাগবে না, আর লাগবে না, রাখি, রাখছি, বিদায়, ধন্যবাদ রাখ, দরকার নাই, দরকার নেই, লাগবে না
+goodbye, good bye, bye, that s all, that is all, nothing else, no thanks, no thank you
+"""
+
+[departments]
+child = """
+পিচ্চি
+বেবি, পোলা, মাইয়া, ছেলেটা, মেয়েটা, দুধ খায় না, বুকের দুধ, ওর বয়স, হামাগুড়ি, আমার ছেলের, আমার মেয়ের
+toddler, my son, my daughter, little boy, little girl, breastfeed, vaccin, preschool
+বাচ্চা, শিশু, বাবু, ছোট ছেলে, ছোট মেয়ে, ছেলের বয়স, মেয়ের বয়স, নাতি, নাতনি, নবজাতক, পেডিয়াট্রি, মাসের ছেলে, মাসের মেয়ে, বছরের ছেলে, বছরের মেয়ে, ছেলে মাস, মেয়ে মাস, টিকা
+child, =kid, kids, baby, infant, toddler, newborn, my little, year old son, year old daughter, son years old, daughter years old, month old, months old, pediatric, paediatric, grandson, granddaughter
+"""
+dental = """
+পাটি, শিরশির
+দাত, দাঁতের, দন্ত, মুখের ভেতর, চিবা, মাঢ়ি
+chew, wisdom, implant
+দাঁত, মাড়ি, ডেন্টাল, ডেন্টিস্ট, আক্কেল, রুট ক্যানেল, স্কেলিং
+tooth, teeth, dental, dentist, gum, gums, toothache, molar, root canal, cavity, filling, braces
+"""
+heart = """
+ইকো, এনজিওগ্রাম, বুকের ভিতর, বুকের ভেতর
+echocardiogram, angiogram
+বুকটা, বুকের বাম, বুকের মাঝ, বুক ভার, বুক ধুকপুক, ধকধক, হার্টবিট, স্টেন্ট, কোলেস্টেরল
+cholesterol, stent, bypass, pacemaker, pulse
+হার্ট, হৃদ, হৃৎ, বুক ব্যথা, বুকের ব্যথা, বুক ধড়ফড়, ধড়ফড়, বুক চাপ, কার্ডিয়া, ইসিজি, হৃদপিণ্ড, বাইপাস, রিং পরা
+heart, chest, cardiac, cardiolog, palpitation, ecg, heartbeat, angina
+"""
+skin = """
+আঁচিল, বগল, আঙুলের ফাঁক
+ঘামাচি, মুখের দাগ, মুখ দাগ, লাল লাল, লাল দাগ, লাল হয়ে, ফোঁড়া, নখ, সোরিয়াসিস, শ্বেতী, গোটা, ফোসকা, চাকা চাকা, =টাক
+spots, blister, nail, psoriasis, wart, mole, bald, scalp, eczema, red patches
+চর্ম, চামড়া, ত্বক, স্কিন, চুলকা, চুলকানি, ব্রণ, এলার্জি, অ্যালার্জি, চুল পড়, চুল পড়া, চুল উঠ, খুশকি, =দাদ, একজিমা, র‍্যাশ, ফুসকুড়ি, মেছতা
+skin, itch, rash, acne, pimple, eczema, hair, dandruff, dermatolog, allergy, ringworm
+"""
+medicine = """
+ইনসুলিন, কৃমি
+shiver, burning up, insulin
+কোমর, হাঁটু, জয়েন্ট, বাতের, ঘুম হয় না, ঘুম আসে না, ওজন, রক্তচাপ, থাইরয়েড, বুক জ্বালা, কফ, নাক দিয়ে পানি, শরীর খারাপ, শরীরটা ভালো না, অসুস্থ, চেকআপ, গা গরম, বদহজম, পায়খানা, প্রস্রাব, টাইফয়েড, ডেঙ্গু, জন্ডিস, এসিডিটি, শ্বাসকষ্ট, হাত পা, অবশ, গলা
+back pain, knee, joint, sleep, weight, thyroid, acidity, heartburn, runny nose, unwell, feel sick, feeling sick, =ill, check up, checkup, indigestion, urine, dengue, typhoid, asthma, infection, throat, pressure, thirsty, appetite
+মেডিসিন, শরীর বল, রুচি, ক্লান্ত, জ্বর, কাশি, সর্দি, ঠান্ডা, গলা ব্যথা, পেট, গ্যাস্ট্রিক, ডায়াবেটিস, সুগার, প্রেসার, প্রেশার, দুর্বল, মাথা ব্যথা, মাথাব্যথা, মাথা ঘোর, বমি, ডায়রিয়া, শরীর ব্যথা, গা ব্যথা, জেনারেল, সাধারণ ডাক্তার, হাঁপানি, আমাশয়, মাথা ধর
+medicine, fever, cough, a cold, sore throat, stomach, belly, gastric, diabet, sugar, blood pressure, weak, tired, headache, dizzy, vomit, diarrh, general, body ache, =flu, nausea, physician, fatigue
+"""
+
+[answers]
+yes = """
+হ্যাঁ, হ্যা, =হা, =জি, =জ্বি, =জিএ, ঠিক আছে, ঠিকাছে, =ঠিক, ওকে, আচ্ছা, কনফার্ম, অবশ্যই, হুম, পারফেক্ট, রাজি
+yes, yeah, yep, =ok, okay, sure, correct, =right, confirm, go ahead, book it, perfect, =fine, sounds good
+"""
+please = """
+করেন, করুন, করে দেন, করে দিন, =দেন, =দিন, =দাও, করো
+please do, please
+"""
+no = """
+=না, =নাহ, =জিনা, ভুল, বদল, পরিবর্তন, চেঞ্জ
+=no, nope, =not, wrong, incorrect, change, instead
+"""
+finished = """
+আর কিছু, আর লাগবে না, আল্লাহ হাফেজ, খোদা হাফেজ
+that s all, that is all, nothing else, bye, goodbye
+"""

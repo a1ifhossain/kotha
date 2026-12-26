@@ -1,0 +1,52 @@
+# What the assistant says. Words in {braces} are filled in by dialogue.py from the timetable,
+# never by a language model.
+
+greet = { bn = "আসসালামু আলাইকুম, {clinic}। কীভাবে সাহায্য করতে পারি?", en = "Hello, this is {clinic}. How can I help you?" }
+
+ask_department = { bn = "কী সমস্যার জন্য ডাক্তার দেখাবেন?", en = "What problem would you like to see a doctor about?" }
+ask_day = { bn = "{doctor} বসেন {days}। কোন দিন আসবেন?", en = "{doctor} is here {days}. Which day would you like?" }
+every_day_but = { bn = "{days} বাদে প্রতিদিন", en = "every day except {days}" }
+ask_time = { bn = "{day}, {times} খালি আছে। কোন সময় আসবেন?", en = "On {day}, {times} are free. Which time would you like?" }
+ask_phone = { bn = "আপনার মোবাইল নম্বরটা বলুন।", en = "What is your mobile number?" }
+ask_rest = { bn = "{digits}। তারপর?", en = "{digits}. And the rest?" }
+ask_first_part = { bn = "আগে শুধু প্রথম পাঁচটা সংখ্যা বলুন।", en = "Please say just the first five digits." }
+ask_last_part = { bn = "{digits}। এবার শেষ ছয়টা সংখ্যা বলুন।", en = "{digits}. Now the last six digits, please." }
+ask_change = { bn = "কী বদলাব? সমস্যা, দিন, সময়, নাকি নম্বর?", en = "What should I change? The problem, the day, the time or the number?" }
+ask_cancel_day = { bn = "কোন দিনের অ্যাপয়েন্টমেন্ট বাতিল করব?", en = "Which day is the appointment you want to cancel?" }
+ask_more = { bn = "আর কিছু লাগবে?", en = "Anything else?" }
+
+confirm = { bn = "{doctor}, {day}, {time}। আপনার নম্বর {phone}। বুক করব?", en = "{doctor}, {day}, at {time}. Your number is {phone}. Shall I book it?" }
+confirm_cancel = { bn = "{day}, {time}, {doctor}। এই অ্যাপয়েন্টমেন্ট বাতিল করব?", en = "{day}, at {time}, {doctor}. Shall I cancel this appointment?" }
+
+booked = { bn = "বুক হয়ে গেছে। {day}, {time}। দশ মিনিট আগে আসবেন।", en = "It is booked. {day}, at {time}. Please come ten minutes early." }
+cancelled = { bn = "অ্যাপয়েন্টমেন্ট বাতিল করা হয়েছে।", en = "The appointment is cancelled." }
+kept = { bn = "ঠিক আছে, অ্যাপয়েন্টমেন্ট আগের মতোই থাকল।", en = "All right, the appointment stays as it was." }
+
+not_that_day = { bn = "{day} {doctor} বসেন না।", en = "{doctor} is not here on {day}." }
+day_full = { bn = "{day} আর কোনো সময় খালি নেই।", en = "Nothing is free on {day}." }
+too_far = { bn = "এত পরের দিন এখন বুক করা যায় না।", en = "I cannot book that far ahead yet." }
+next_day = { bn = "সবচেয়ে কাছের দিন {day}।", en = "The next free day is {day}." }
+not_free = { bn = "{time} খালি নেই।", en = "{time} is not free." }
+just_taken = { bn = "দুঃখিত, সময়টা এইমাত্র অন্য কেউ নিয়ে নিয়েছেন।", en = "Sorry, someone else has just taken that time." }
+misheard = { bn = "নম্বরটা ঠিকমতো শুনতে পাইনি।", en = "I did not get that number right." }
+not_found = { bn = "এই নম্বরে ওই দিনের কোনো অ্যাপয়েন্টমেন্ট পেলাম না।", en = "I found no appointment for this number on that day." }
+
+hours = { bn = "ক্লিনিক {opens} থেকে {closes} পর্যন্ত খোলা। {closed} বন্ধ।", en = "The clinic is open from {opens} to {closes}. It is closed on {closed}." }
+fee = { bn = "{doctor}, ভিজিট {fee}।", en = "{doctor}'s fee is {fee}." }
+fees = { bn = "ভিজিট {low} থেকে {high}, ডাক্তার অনুযায়ী।", en = "Fees are from {low} to {high}, depending on the doctor." }
+doctor = { bn = "{department} বিভাগে {doctor} বসেন {days}।", en = "{doctor} is the {department} doctor, here {days}." }
+departments = { bn = "আমাদের {departments} বিভাগ আছে।", en = "We have {departments}." }
+
+emergency = { bn = "এটা জরুরি অবস্থা হলে এখনই নয় নয় নয় নম্বরে ফোন করুন, বা কাছের হাসপাতালের জরুরি বিভাগে যান। দেরি করবেন না।", en = "If this is an emergency, call nine nine nine now, or go to the nearest hospital emergency room. Please do not wait." }
+handoff = { bn = "আমি আপনাকে রিসেপশনে দিচ্ছি। একটু ধরুন।", en = "I will pass you to the front desk. Please hold." }
+goodbye = { bn = "ধন্যবাদ, ভালো থাকবেন।", en = "Thank you. Take care." }
+nothing_booked = { bn = "ঠিক আছে, কিছু বুক করিনি।", en = "All right, I have not booked anything." }
+
+sorry = { bn = "দুঃখিত, বুঝতে পারিনি।", en = "Sorry, I did not understand." }
+example_department = { bn = "যেমন বলতে পারেন, আমার জ্বর, বা দাঁতে ব্যথা।", en = "You can say, for example, I have a fever, or I have a toothache." }
+example_day = { bn = "যেমন বলতে পারেন, আগামীকাল, বা সোমবার।", en = "You can say, for example, tomorrow, or Monday." }
+example_time = { bn = "যেমন বলতে পারেন, সকাল দশটা।", en = "You can say, for example, ten a.m." }
+example_phone = { bn = "একটা একটা করে সংখ্যা বলুন।", en = "Please say the digits one by one." }
+example_confirm = { bn = "হ্যাঁ বা না বলুন।", en = "Please say yes or no." }
+example_help = { bn = "আমি অ্যাপয়েন্টমেন্ট নিতে বা বাতিল করতে পারি।", en = "I can book or cancel an appointment." }
+still_there = { bn = "হ্যালো, শুনতে পাচ্ছেন?", en = "Hello, are you still there?" }

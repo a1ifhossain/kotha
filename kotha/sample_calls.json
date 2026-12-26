@@ -1,0 +1,30 @@
+{
+  "bn": {
+    "speaker": 12,
+    "pace": 1.0,
+    "lines": [
+      "হ্যালো, আমার দুই দিন ধরে জ্বর, ডাক্তার দেখাতে চাই",
+      "কালকে সকালে",
+      "ভিজিট কত টাকা",
+      "সাড়ে দশটায় আসব",
+      "শূন্য এক সাত এক দুই, তিন চার পাঁচ ছয় সাত আট",
+      "না, সাড়ে এগারোটায় করেন",
+      "হ্যাঁ, ঠিক আছে",
+      "না, ধন্যবাদ"
+    ]
+  },
+  "en": {
+    "speaker": 0,
+    "pace": 0.9,
+    "lines": [
+      "Hello, I have a toothache and I want to see a doctor.",
+      "How much is the fee?",
+      "Monday evening please.",
+      "Half past six.",
+      "Zero one seven one two, three four five six seven eight.",
+      "No, make it seven thirty.",
+      "Yes, that is right.",
+      "No, thank you."
+    ]
+  }
+}

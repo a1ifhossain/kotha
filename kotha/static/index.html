@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kotha</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%236b2d5c'/><path d='M8 13v6M12 9v14M16 12v8M20 7v18M24 13v6' stroke='white' stroke-width='2.4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Kotha <span lang="bn">কথা</span></h1>
+  <p>A phone assistant that books and cancels clinic appointments, in Bangla or English.</p>
+</header>
+<main>
+  <section class="call">
+    <div class="bar">
+      <fieldset id="language">
+        <legend class="hidden">Language</legend>
+        <label><input type="radio" name="language" value="bn" checked> <span lang="bn">বাংলা</span></label>
+        <label><input type="radio" name="language" value="en"> <span>English</span></label>
+      </fieldset>
+      <button id="talk" class="main">Call with microphone</button>
+      <button id="sample">Play a sample call</button>
+      <button id="hang" hidden>Hang up</button>
+    </div>
+    <div class="line">
+      <canvas id="meter" width="720" height="56" aria-hidden="true"></canvas>
+      <p id="status" role="status">Not in a call</p>
+    </div>
+    <ol id="talked" aria-live="polite"></ol>
+    <form id="form">
+      <label for="text" class="hidden">Type instead of speaking</label>
+      <input id="text" autocomplete="off" maxlength="300" placeholder="Or type here during a call" disabled>
+      <button id="send" disabled>Send</button>
+    </form>
+  </section>
+  <aside>
+    <section>
+      <h2>What it has understood</h2>
+      <dl id="state">
+        <div><dt>Wants to</dt><dd data-field="goal"></dd></div>
+        <div><dt>Department</dt><dd data-field="department"></dd></div>
+        <div><dt>Day</dt><dd data-field="day"></dd></div>
+        <div><dt>Time</dt><dd data-field="time"></dd></div>
+        <div><dt>Mobile</dt><dd data-field="phone"></dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Time to answer</h2>
+      <p id="total">Shown after the first spoken turn.</p>
+      <div id="bars" aria-hidden="true"></div>
+      <ul id="legend"></ul>
+    </section>
+    <section>
+      <h2>Appointments</h2>
+      <ul id="appointments"></ul>
+    </section>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
