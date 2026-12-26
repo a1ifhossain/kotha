@@ -6,7 +6,9 @@ A phone assistant for a clinic that speaks Bangla and English. Callers describe 
 
 ![A Bangla call: the assistant finds a time and books it](docs/demo.gif)
 
-**[Watch the video with sound](docs/demo.mp4)** (2½ minutes; the caller is a synthetic voice, the assistant's answers are live)
+**Demo video, with sound** (2½ minutes; the caller is a synthetic voice, the assistant's answers are live; also in [docs](docs/demo.mp4)):
+
+https://github.com/user-attachments/assets/e52fb680-6552-44aa-b4ff-2c2a4e0a8a76
 
 ## Features
 
